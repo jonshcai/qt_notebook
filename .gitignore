@@ -1,0 +1,9 @@
+*.pro.user
+*.pro.user.*
+build-*/
+*.o
+*.exe
+debug/
+release/
+Makefile
+*.stash
